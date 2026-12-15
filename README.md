@@ -1,9 +1,9 @@
 # Proyek Kecerdasan Buatan - Kelompok 31
 # Analisis Keputusan Evaluasi Kendaraan Menggunakan KNN dan Decision Tree
 
-# Dataset dan Petunjuk Data Preprocessing
+## Dataset dan Petunjuk Data Preprocessing
 
-## 1. Sumber Data
+### 1. Sumber Data
 
 Dataset yang digunakan dalam proyek ini adalah Car Evaluation Dataset yang diperoleh dari UCI Machine Learning Repository.
 
@@ -12,7 +12,7 @@ https://archive.ics.uci.edu/dataset/19/car+evaluation
 
 Dataset terdiri atas 1.728 data dengan enam atribut fitur kategorikal dan satu atribut target klasifikasi.
 
-## 2. Struktur Data
+### 2. Struktur Data
 
 Dataset memiliki enam fitur masukan, yaitu:
 - buying
@@ -27,7 +27,7 @@ Atribut target:
 
 Target terdiri atas empat kelas, yaitu unacc, acc, good, dan vgood.
 
-## 3. Persiapan Data
+### 3. Persiapan Data
 
 Tahapan persiapan data dilakukan menggunakan Python melalui Jupyter Notebook.
 
@@ -42,7 +42,7 @@ Tahapan preprocessing meliputi:
 
 Encoder dipelajari menggunakan data training dan kemudian diterapkan pada data testing untuk menghindari data leakage.
 
-## 4. Menjalankan Eksperimen
+### 4. Menjalankan Eksperimen
 
 1. Unduh dataset dari tautan UCI Machine Learning Repository.
 2. Simpan dataset pada folder data.
@@ -50,7 +50,7 @@ Encoder dipelajari menggunakan data training dan kemudian diterapkan pada data t
 4. Pastikan library yang diperlukan telah terpasang.
 5. Jalankan seluruh sel notebook dari awal hingga akhir.
 
-## 5. Reproduksibilitas
+### 5. Reproduksibilitas
 
 Pembagian data menggunakan random_state=42 agar hasil pembagian dapat direproduksi. Seluruh model menggunakan data training dan testing yang sama. Parameter dipilih berdasarkan validasi, sedangkan data testing hanya digunakan untuk evaluasi akhir agar perbandingan model tetap konsisten dan objektif.
 
