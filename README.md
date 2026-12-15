@@ -53,4 +53,4 @@ Encoder dipelajari menggunakan data training dan kemudian diterapkan pada data t
 
 ## 5. Reproduksibilitas
 
-Pembagian data menggunakan random_state=42 agar hasil pembagian dapat direproduksi. Seluruh model menggunakan data training dan testing yang sama agar hasil evaluasi dapat dibandingkan secara konsisten.
+Pembagian data menggunakan random_state=42 agar hasil pembagian dapat direproduksi. Seluruh model menggunakan data training dan testing yang sama. Parameter dipilih berdasarkan validasi, sedangkan data testing hanya digunakan untuk evaluasi akhir agar perbandingan model tetap konsisten dan objektif.
