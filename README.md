@@ -1,5 +1,4 @@
-# Proyek Kecerdasan Buatan
-# Kelompok 31
+# Proyek Kecerdasan Buatan - Kelompok 31
 # Analisis Keputusan Evaluasi Kendaraan Menggunakan KNN dan Decision Tree
 
 # Dataset dan Petunjuk Data Preprocessing
@@ -54,3 +53,12 @@ Encoder dipelajari menggunakan data training dan kemudian diterapkan pada data t
 ## 5. Reproduksibilitas
 
 Pembagian data menggunakan random_state=42 agar hasil pembagian dapat direproduksi. Seluruh model menggunakan data training dan testing yang sama. Parameter dipilih berdasarkan validasi, sedangkan data testing hanya digunakan untuk evaluasi akhir agar perbandingan model tetap konsisten dan objektif.
+
+## Pembagian Tugas
+
+| Anggota | NIM | Tugas dan Tanggung Jawab |
+|---|---|---|
+| Safira Ayu Damayanti | M0403241010 | Formulasi masalah, tinjauan metode, dan perancangan eksperimen. |
+| Muflichah Widi Wulandari | M0403241100 | Pengumpulan dan persiapan data serta representasi input. |
+| Asty Athetha Loethan | M0403241089 | Implementasi algoritma utama, pengujian, dan reproduksibilitas. |
+| Fatimah Puspa Jani | M0403241070 | Evaluasi, visualisasi, analisis hasil, dan integrasi dokumentasi. |
