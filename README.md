@@ -47,7 +47,7 @@ Encoder dipelajari menggunakan data training dan kemudian diterapkan pada data t
 
 1. Unduh dataset dari tautan UCI Machine Learning Repository.
 2. Simpan dataset pada folder data.
-3. Buka notebook Dataset Preprocessing.ipynb.
+3. Buka notebook Data_Preprocessing.ipynb.
 4. Pastikan library yang diperlukan telah terpasang.
 5. Jalankan seluruh sel notebook dari awal hingga akhir.
 
